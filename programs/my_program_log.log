@@ -1,0 +1,13 @@
+INFO : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : This is test INFO message
+DEBUG : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : This is test DEBUG message
+WARNING : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : This is test WARNING message
+CRITICAL : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : This is test CRITICAL message
+ERROR : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : This is test ERROR message
+INFO : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : Reached try block
+INFO : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : opening file handle
+ERROR : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : Reached except block. Got Error in try-block: '[Errno 2] No such file or directory: 'D:\\some\\wrong\\path.txt'' 
+INFO : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : We are using this block to handle file open error like file not found, permission error etc
+DEBUG : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : Please check the file path provided in open() function
+INFO : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : Reached finally-block
+INFO : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : Closing file handle
+ERROR : 2026-05-22 16:23:36,802 : 17_program_on_capturing_logs.py : Not able to close file handle. error message is:'name 'my_file_handle' is not defined'

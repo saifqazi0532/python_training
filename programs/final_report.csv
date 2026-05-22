@@ -1,0 +1,86 @@
+IP,DATE,URL,Title,First_Paragraph,Top_Menu,All_Paragraphs,All_Urls
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Welcome to Python.org,Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More,Python,Notice: This page displays a fallback because interactive scripts did not run. Possible causes include disabled JavaScript or failure to load scripts or stylesheets.,https://www.python.org/psf/
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Dummy Data,Dummy Data,PSF,"Calculations are simple with Python, and expression syntax is straightforward: the operators +, -, * and / work as expected; parentheses () can be used for grouping. More about simple math functions in Python 3.",https://docs.python.org
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Docs,"Lists (known as arrays in other languages) are one of the compound data types that Python understands. Lists can be indexed, sliced and manipulated with other built-in functions. More about lists in Python 3",https://pypi.org/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,PyPI,"Python knows the usual control flow statements that other languages speak — if, for, while and range — with some of its own twists, of course. More control flow tools in Python 3",https://donate.python.org/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Jobs,"The core of extensible programming is defining functions. Python allows mandatory and optional arguments, keyword arguments, and even arbitrary argument lists. More about defining functions in Python 3",https://www.linkedin.com/company/python-software-foundation/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Community,"Experienced programmers in any other language can pick up Python very quickly, and beginners find the clean syntax and indentation structure easy to learn. Whet your appetite with our Python 3 overview.",https://fosstodon.org/@ThePSF
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Python is a programming language that lets you work quickly and integrate systems more effectively. Learn More,https://twitter.com/ThePSF
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Dummy Data,Dummy Data,Dummy Data,"Whether you're new to programming or an experienced developer, it's easy to learn and use Python.",http://brochure.getpython.info/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Start with our Beginner’s Guide,https://docs.python.org/3/license.html
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Python source code and installers are available for download for all versions!,https://wiki.python.org/moin/BeginnersGuide
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Latest: Python 3.14.5,https://docs.python.org/3/faq/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,"Documentation for Python's standard library, along with tutorials and guides, are available online.",https://translations.python.org/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,docs.python.org,https://peps.python.org
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Dummy Data,Dummy Data,Dummy Data,Looking for work or have a Python related position that you're trying to hire for? Our relaunched community-run job board is the place to go.,https://wiki.python.org/moin/PythonBooks
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,jobs.python.org,https://wiki.python.org/moin/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,More,http://pyfound.blogspot.com/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,More,http://pycon.blogspot.com/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,More,http://planetpython.org/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Building an open-source and cross-platform Azure CLI with Python by Dan Taylor,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Dummy Data,Dummy Data,Dummy Data,More,http://docs.python.org/3/tutorial/introduction.html#using-python-as-a-calculator
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,"The mission of the Python Software Foundation is to promote, protect, and advance the Python programming language, and to support and facilitate the growth of a diverse and international community of Python programmers. Learn more ",https://us.pycon.org/2026/attend/information/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,"
+Become a Member
+Donate to the PSF
+",https://docs.python.org
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,"
+Copyright ©2001-2026.
+                             Python Software Foundation
+                             Legal Statements
+                             Privacy Notice
+
+",https://blog.python.org
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://pyfound.blogspot.com/2026/05/psf-welcomes-hudson-river-trading-hrt.html
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://pyfound.blogspot.com/2026/05/announcing-psf-community-service-award.html
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://pyfound.blogspot.com/2026/05/strategic-planning-at-psf.html
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://blog.python.org/2026/05/python-3145-is-out/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://blog.python.org/2026/05/python-3150-beta-1/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://www.djangoproject.com/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://trypyramid.com/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://bottlepy.org
+123.123.123.123,26/Apr/2000,http://search.netscape.com/Computers/Data_Formats/Document/Text/RTF,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://www.tornadoweb.org/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://flask.palletsprojects.com/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://litestar.dev/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://fastapi.tiangolo.com/
+123.123.123.123,26/Apr/2000,http://www.jafsoft.com/asctortf/,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://en.wikipedia.org/wiki/Tkinter
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://pygobject.gnome.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://riverbankcomputing.com/software/pyqt/intro
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://wiki.qt.io/Qt_for_Python
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://kivy.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://www.wxpython.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://dearpygui.readthedocs.io/en/latest/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://pytorch.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://www.tensorflow.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://scikit-learn.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://huggingface.co/docs/transformers/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://docs.anthropic.com/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://langchain.com/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://scipy.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://pandas.pydata.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://ipython.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://buildbot.net/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://trac.edgewall.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://www.roundup-tracker.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://docs.ansible.com/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://saltproject.io/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://www.openstack.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://xon.sh/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,http://brochure.getpython.info/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://docs.python.org/3/license.html
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://wiki.python.org/moin/BeginnersGuide
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://docs.python.org/3/faq/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://translations.python.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://peps.python.org
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://wiki.python.org/moin/PythonBooks
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://wiki.python.org/moin/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,http://pyfound.blogspot.com/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,http://pycon.blogspot.com/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,http://planetpython.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://wiki.python.org/moin/PythonEventsCalendar#Submitting_an_Event
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://devguide.python.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://github.com/python/cpython/issues
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://mail.python.org/mailman/listinfo/python-dev
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://github.com/python/pythondotorg/issues
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://status.python.org/
+Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,Dummy Data,https://policies.python.org/python.org/Privacy-Notice/
